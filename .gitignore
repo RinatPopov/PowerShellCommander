@@ -1,0 +1,17 @@
+# Пользовательские данные и логи программы
+commands.ini
+history_log.doc
+
+# Кэш и сборочные папки Python / PyInstaller
+__pycache__/
+*.py[cod]
+build/
+dist/
+*.spec
+
+# Окружение и настройки редакторов
+venv/
+env/
+.vscode/
+.idea/
+*.exe
