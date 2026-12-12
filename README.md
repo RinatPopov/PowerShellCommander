@@ -1,6 +1,9 @@
 # ⚡ PowerShell Master Commander v2.3 Pro
 
 Автономная графическая оболочка для Windows, предназначенная для быстрого запуска команд PowerShell в фоновом режиме, ведения собственной базы скриптов с описаниями и автоматического аудита всех сеансов.
+## 🎥 Видеообзор программы
+
+[![Обзор PowerShell Master Commander v2.3 Pro на YouTube](https://youtube.com)](https://youtu.be)
 
 ![Скриншот главного окна](screenshots/screenshot.png)
 | Выполнение командлетов PowerShell | Запуск системных утилит Windows |
